@@ -30,7 +30,7 @@ Follow these steps to set up the project locally:
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/LaravelDaily/Laravel-Multi-Vendor-E-Commerce-Structure.git project
+   git clone https://github.com/AzzieRobel/ecommerce-db-laravel.git project
    cd project
    ```
 
