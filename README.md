@@ -8,7 +8,7 @@ The purpose is for developers to take this example and simulate various e-commer
 
 This is the DB schema:
 
-![](https://laraveldaily.com/uploads/2025/01/database-structure-min.png)
+![](https://res.cloudinary.com/dnhvsfxor/image/upload/v1770640712/database-structure-min_bzqmgy.png)
 
 ---
 
@@ -16,11 +16,11 @@ This is the DB schema:
 
 With factories and seeders, you can play around with various scenarios, here are examples of a few DB tables after `php artisan migrate --seed`:
 
-![](https://laraveldaily.com/uploads/2025/01/order-refunds-table-example.png)
+![](https://res.cloudinary.com/dnhvsfxor/image/upload/v1770640711/order-refunds-table_aggw4i.png)
 
-![](https://laraveldaily.com/uploads/2025/01/orders-table-example.png)
+![](https://res.cloudinary.com/dnhvsfxor/image/upload/v1770640711/orders-table_i06rv0.png)
 
-![](https://laraveldaily.com/uploads/2025/01/product-table-example.png)
+![](https://res.cloudinary.com/dnhvsfxor/image/upload/v1770640711/product-table_xi1rcu.png)
 
 ---
 
